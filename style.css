@@ -1,0 +1,51 @@
+h1{
+    color: brown;
+    text-align: center;
+    letter-spacing: normal;
+    font-weight: bolder;
+}
+img{
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    float: right;
+}
+hr{
+    text-decoration: underline;
+}
+center{
+    color:purple;
+    font-size: medium;
+    line-height: 10px;
+}
+h2{
+    color: brown;
+    letter-spacing: 3px;
+    background-color: lightgrey;
+}
+p{
+
+    color: orange;
+    letter-spacing: 3px;
+}
+ul{
+  text-align: left;
+  color: orange;
+  font-size: 20px;
+}
+table{
+    color: orange;
+    font-weight: 500;
+}
+body{ 
+    background-color: bisque;
+
+}
+div{
+    background-color: aqua;
+    font-size: xx-large;
+}
+
+
+
+
